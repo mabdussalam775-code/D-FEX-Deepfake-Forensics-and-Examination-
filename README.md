@@ -13,7 +13,7 @@ I led the development of D-FEX, an AI-powered digital forensics application, ove
 - Examination history and detailed forensic results.
 - Professional CustomTkinter desktop interface with theme switching.
 
-- **Technical Leadership & Contributions – D-FEX**
+**Technical Leadership & Contributions – D-FEX**
 
 - Led the technical development and implementation of the D-FEX project.
 - Defined system architecture and guided technology selection.
