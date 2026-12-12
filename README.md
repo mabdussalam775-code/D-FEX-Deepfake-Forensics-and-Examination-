@@ -12,3 +12,16 @@ I led the development of D-FEX, an AI-powered digital forensics application, ove
 - SQL Server database integration.
 - Examination history and detailed forensic results.
 - Professional CustomTkinter desktop interface with theme switching.
+
+- **Technical Leadership & Contributions – D-FEX**
+
+- Led the technical development and implementation of the D-FEX project.
+- Defined system architecture and guided technology selection.
+- Coordinated team tasks, development priorities, and feature integration.
+- Directed the integration of AI-powered image and video deepfake detection pipelines.
+- Oversaw the implementation of EfficientNetB0, MTCNN, and Grad-CAM.
+- Guided the integration of SHA-256 hashing, metadata extraction, and SQL Server.
+- Managed integration between the desktop GUI, AI models, and forensic modules.
+- Identified technical challenges, troubleshot issues, and guided solutions.
+- Promoted modular, maintainable, and reliable software development practices.
+- Drove the project from individual components toward a unified digital forensics application.
